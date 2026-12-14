@@ -1,0 +1,24 @@
+[2026-12-14 | Day 1]
+Issue: Typed `pip install pandas scikit-learn jupyter` inside `hello_world.py` and got `SyntaxError: invalid syntax`.
+Cause: `pip` is a terminal command, not Python code, so running it inside a `.py` script fails.
+Fix: Run `pip install` commands directly in the VS Code PowerShell terminal prompt (`PS C:\...>`).
+
+[2026-12-14 | Day 1]
+Issue: VS Code failed to clone the GitHub repository and asked to install Git for Windows.
+Cause: Git was not yet installed on Windows after setting up Python and VS Code.
+Fix: Installed Git for Windows (`git-scm.com`), restarted VS Code, signed in to GitHub, and cloned the repo.
+
+[2026-12-15 | Day 2]
+Issue: VS Code prompted to use a different environment.
+Cause: Kernel (Python 3.1) was not selected.
+Fix: Selected Kernel environment and continued the code.
+
+[2026-12-15 | Day 2]
+Issue: Typed the variable with first letter as upper case.
+Cause: - (learnt that it is much preferred and efficient to keep it in lower case)
+Fix: Made the variable lower case.
+
+[2026-12-15 | Day 2]
+Issue: On typing the .dtype lines of code, python only gave one line as output.
+Cause: Instead of using 'print()' function, I directly called the dtype() function.
+Fix: Itterated the print function into all lines.

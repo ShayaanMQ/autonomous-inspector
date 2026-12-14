@@ -1,0 +1,4 @@
+stage-1-telemetry/uav_data.csv/
+*.csv
+__pycache__/
+.ipynb_checkpoints/
